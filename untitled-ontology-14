@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#"
+     xml:base="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_0bfbb25c_3f49_4c8b_b853_974750403353 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_0bfbb25c_3f49_4c8b_b853_974750403353">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_cd7d3a14_1a44_4ebc_a358_daa51cfcb621"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_2d54cbc5_bb70_4b86_9a43_15b9f5aa9aff -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_2d54cbc5_bb70_4b86_9a43_15b9f5aa9aff">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_2f81faa2_c033_4774_81ed_42d825602f45 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_2f81faa2_c033_4774_81ed_42d825602f45">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_cd7d3a14_1a44_4ebc_a358_daa51cfcb621"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_5648d89e_e392_4aa9_9ece_82f4670c73dd -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_5648d89e_e392_4aa9_9ece_82f4670c73dd">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_5bb0c579_4402_4e77_8e98_3b6dfbe24be3 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_5bb0c579_4402_4e77_8e98_3b6dfbe24be3">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_787f682c_8810_46d0_8884_b7cf03e3ec75 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_787f682c_8810_46d0_8884_b7cf03e3ec75">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_cd7d3a14_1a44_4ebc_a358_daa51cfcb621"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_78c8278a_a0d0_4565_a2f5_413278e36694 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_78c8278a_a0d0_4565_a2f5_413278e36694">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_92d93fd9_84cb_4a98_b319_794216d052c3 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_92d93fd9_84cb_4a98_b319_794216d052c3">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#haDirigente"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_b14479d5_6c74_4c7b_9b9a_979b3a9342e9 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_b14479d5_6c74_4c7b_9b9a_979b3a9342e9">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_cd7d3a14_1a44_4ebc_a358_daa51cfcb621"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_cd7d3a14_1a44_4ebc_a358_daa51cfcb621 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_cd7d3a14_1a44_4ebc_a358_daa51cfcb621"/>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_e6aee7ee_e58f_456c_ad47_0c0d793fda71 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_e6aee7ee_e58f_456c_ad47_0c0d793fda71">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_e733bbc8_c477_4021_bca2_adac1f702dac -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_e733bbc8_c477_4021_bca2_adac1f702dac">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#OWLClass_d2c98152_995e_42f9_be30_b3893937ee46"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#haDirigente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/bibu/ontologies/2026/0/untitled-ontology-14#haDirigente"/>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
